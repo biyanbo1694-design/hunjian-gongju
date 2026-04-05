@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "storyboard-mix-lite"
+version = "0.1.0"
+description = "Lite storyboard remix tool for Windows desktop"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "PySide6>=6.8,<7.0",
+]
+
+[project.scripts]
+storyboard-mix-lite = "storyboard_mix_lite.app:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+storyboard_mix_lite = ["ui/assets/*.svg", "ui/assets/*.ico"]

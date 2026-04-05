@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local environments and tool caches
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Build and packaged outputs
+build/
+dist/
+
+# Large local runtime dependencies
+ffmpeg/
+models/
+
+# Local workspaces and generated state
+workspace/
+smoke_workspace*
+
+# Temp logs and screenshots
+tmp_*
+*.log
+
+# Local generated media / scratch files
+*.tmp
+
+# Duplicate handoff export
+项目协同交接_完整信息.txt
